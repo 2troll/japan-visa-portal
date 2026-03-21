@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Visa & Immigration Portal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; background: #0f0d0a; color: #f5f1e8; line-height: 1.8; }
+        nav { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; 
+              padding: 24px 40px; background: rgba(15, 13, 10, 0.95); backdrop-filter: blur(10px); z-index: 1000; 
+              border-bottom: 1px solid #2a261f; }
+        .logo { font-size: 1.3rem; font-weight: 300; letter-spacing: 2px; color: #c4a677; }
+        nav ul { display: flex; gap: 40px; list-style: none; }
+        nav a { color: #a89a7e; text-decoration: none; font-size: 0.95rem; transition: color 0.3s; letter-spacing: 0.5px; }
+        nav a:hover { color: #c4a677; }
+        .hero { min-height: 100vh; background: linear-gradient(135deg, #1a1815 0%, #0f0d0a 100%); display: flex; 
+                flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; 
+                overflow: hidden; padding: 40px 20px; margin-top: 60px; }
+        .hero h1 { font-size: 4.5rem; font-weight: 300; letter-spacing: 3px; color: #c4a677; margin-bottom: 20px; }
+        .hero-subtitle { font-size: 1.3rem; color: #a89a7e; margin-bottom: 40px; font-style: italic; letter-spacing: 1px; }
+        .hero-description { max-width: 600px; font-size: 1.1rem; color: #a89a7e; margin-bottom: 50px; line-height: 2; }
+        .cta-button { display: inline-block; padding: 16px 48px; background-color: #c4a677; color: #0f0d0a; 
+                      text-decoration: none; font-weight: 600; letter-spacing: 2px; transition: all 0.3s; 
+                      border: 2px solid #c4a677; font-size: 0.95rem; cursor: pointer; }
+        .cta-button:hover { background-color: transparent; color: #c4a677; transform: translateY(-3px); }
+        section { padding: 80px 40px; max-width: 1200px; margin: 0 auto; }
+        .section-title { font-size: 2.8rem; font-weight: 300; letter-spacing: 2px; color: #c4a677; 
+                        margin-bottom: 40px; text-align: center; position: relative; padding-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin-top: 40px; }
+        .country-card { padding: 30px; background: #1a1815; border: 1px solid #2a261f; text-align: center; 
+                       transition: all 0.3s; cursor: pointer; }
+        .country-card:hover { border-color: #c4a677; transform: translateY(-5px); }
+        .country-emoji { font-size: 3rem; margin-bottom: 15px; }
+        .country-name { font-size: 1.3rem; color: #c4a677; margin-bottom: 10px; }
+        footer { background: #1a1815; border-top: 1px solid #2a261f; padding: 60px 40px; text-align: center; color: #a89a7e; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2.5rem; } nav ul { display: none; } .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">JAPAN VISA PORTAL</div>
+        <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#study">Study</a></li>
+            <li><a href="#holiday">Holiday</a></li>
+            <li><a href="#residency">Residency</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>JAPAN VISA PORTAL</h1>
+        <p class="hero-subtitle">Your Gateway to Japan · Work, Study, Visit, Stay</p>
+        <p class="hero-description">
+            Complete visa and immigration guide for 14 countries. Detailed requirements, step-by-step processes, 
+            documents checklists, and residency pathways.
+        </p>
+        <button class="cta-button" onclick="document.getElementById('work').scrollIntoView({behavior: 'smooth'})">
+            Start Exploring
+        </button>
+    </div>
+
+    <section id="work">
+        <h2 class="section-title">Work Visa Guide</h2>
+        <div class="grid">
+            <div class="country-card" onclick="location.href='work-china.html'">
+                <div class="country-emoji">🇨🇳</div>
+                <div class="country-name">China</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-south-korea.html'">
+                <div class="country-emoji">🇰🇷</div>
+                <div class="country-name">South Korea</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-thailand.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">Thailand</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-philippines.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">Philippines</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-vietnam.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">Vietnam</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-indonesia.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">Indonesia</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-united-states.html'">
+                <div class="country-emoji">🇺🇸</div>
+                <div class="country-name">United States</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-united-kingdom.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">United Kingdom</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-germany.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">Germany</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-france.html'">
+                <div class="country-emoji">🌍</div>
+                <div class="country-name">France</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-spain.html'">
+                <div class="country-emoji">🇪🇸</div>
+                <div class="country-name">Spain</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-brazil.html'">
+                <div class="country-emoji">🇧🇷</div>
+                <div class="country-name">Brazil</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-argentina.html'">
+                <div class="country-emoji">🇦🇷</div>
+                <div class="country-name">Argentina</div>
+                <p>Work Visa Details →</p>
+            </div>
+            <div class="country-card" onclick="location.href='work-uruguay.html'">
+                <div class="country-emoji">🇺🇾</div>
+                <div class="country-name">Uruguay</div>
+                <p>Work Visa Details →</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Japan Visa & Immigration Portal | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
